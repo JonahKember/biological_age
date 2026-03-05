@@ -19,7 +19,7 @@ def main(config_path):
 
     # Calculate delta-age for each biomarker.
     biomarker_modeling.aggregation.get_delta_age_dataframe(config, mode='test')
-    biomarker_modeling.aggregation.get_biological_age(config)
+    biomarker_modeling.aggregation.get_biological_age(config, mode='test')
 
 
 if __name__ == '__main__':

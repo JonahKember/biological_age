@@ -107,7 +107,7 @@ def get_delta_age_dataframe(config, mode='train'):
     return df_delta_ages
 
 
-def get_biological_age(config):
+def get_biological_age(config, mode='train'):
 
     print('Calculating biological-age...')
 
@@ -116,15 +116,26 @@ def get_biological_age(config):
     df_deltas = pd.read_csv(f'{output_dir}/biomarker_delta_ages.csv')
 
     # Calculate final biological-age.
-    df_cox = pd.DataFrame()
-    df_cox['duration'] = df[config['duration_col']]
-    df_cox['event'] = df[config['event_col']]
-    df_cox['deltas'] = df_deltas.sum(axis=1)
-    df_cox = df_cox.dropna()
+    if mode == 'train':
 
-    cph = CoxPHFitter().fit(df_cox, 'duration', 'event')
-    hazard_ratio = cph.summary['exp(coef)'].item()
-    hazard_ratio_conversion = (np.log(hazard_ratio) / np.log(2)) * config['mrdt']
+        df_cox = pd.DataFrame()
+        df_cox['duration'] = df[config['duration_col']]
+        df_cox['event'] = df[config['event_col']]
+        df_cox['deltas'] = df_deltas.sum(axis=1)
+        df_cox = df_cox.dropna()
+
+        cph = CoxPHFitter().fit(df_cox, 'duration', 'event')
+        hazard_ratio = cph.summary['exp(coef)'].item()
+        hazard_ratio_conversion = (np.log(hazard_ratio) / np.log(2)) * config['mrdt']
+        np.save(f'{output_dir}/hazard_ratio_conversion.npy',hazard_ratio_conversion)
+
+    if mode == 'test':
+
+        df_cox = pd.DataFrame()
+        df_cox['deltas'] = df_deltas.sum(axis=1)
+        df_cox = df_cox.dropna()
+        hazard_ratio_conversion = np.load(f'{output_dir}/hazard_ratio_conversion.npy')
+
 
     delta_age = df_cox['deltas'] * hazard_ratio_conversion
     bio_age = df['age'] + delta_age
