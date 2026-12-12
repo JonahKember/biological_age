@@ -1,11 +1,6 @@
 .DS_Store
-.
-biomarker_info.csv
-NHANES_data_male.csv
-NHANES_data_female.csv
-
-**/testing.ipynb
-
-output
-output_male
-output_female
+__pycache__/
+*.py[cod]
+.venv/
+/data/
+/fitted/

@@ -1,0 +1,21 @@
+name: niaage
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.10
+  - numpy=2.2.6
+  - pandas=2.3.2
+  - scikit-learn=1.7.0
+  - pip
+  - r-base=4.4.3
+  - r-remotes
+  - r-ggplot2=3.5.2
+  - c-compiler
+  - cxx-compiler
+  - fortran-compiler
+  - make
+  - pip:
+      - scipy==1.15.3
+      - lifelines==0.30.0
+      - pygam==0.11.0

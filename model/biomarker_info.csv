@@ -1,0 +1,56 @@
+feature,label,units,log_transform
+BPXPLS,Pulse,bpm,FALSE
+BPXSAR,Systolic blood pressure,mmHg,FALSE
+BPXDAR,Diastolic blood pressure,mmHg,FALSE
+BMXBMI,Body Mass Index,log(kg/m2),TRUE
+URXUMASI,Albumin urine,mg/L,FALSE
+URXUCRSI,Creatinine urine,umol/L,FALSE
+LBDIRNSI,Iron,umol/L,FALSE
+LBDTIBSI,Total iron binding capacity,umol/L,FALSE
+LBXPCT,Transferrin Saturation,%,FALSE
+LBDFERSI,Ferritin,log(ug/L),TRUE
+LBDFOLSI,Folate serum,log(nmol/L),TRUE
+LBDB12SI,Vitamin B12 serum,log(pmol/L),TRUE
+LBXWBCSI,WBC count,log(1000 cells/uL),TRUE
+LBXLYPCT,Lymphocyte,%,FALSE
+LBXMOPCT,Monocyte ,%,FALSE
+LBXNEPCT,Segmented neutrophils ,%,FALSE
+LBXEOPCT,Eosinophils ,%,FALSE
+LBXBAPCT,Basophils ,%,FALSE
+LBDLYMNO,Lymphocyte number,1000 cells/uL,FALSE
+LBDMONO,Monocyte number,1000 cells/uL,FALSE
+LBDNENO,Segmented neutrophils number,1000 cell/uL,FALSE
+LBDEONO,Eosinophils number,1000 cells/uL,FALSE
+LBXRBCSI,Red blood cell count,million cells/uL,FALSE
+LBXHGB,Hemoglobin,g/dL,FALSE
+LBXHCT,Hematocrit,L/L,FALSE
+LBXMCVSI,Mean cell volume,fL,FALSE
+LBXMCHSI,Mean cell hemoglobin,pg,FALSE
+LBXMC,Mean Cell Hemoglobin Concentration,g/dL,FALSE
+LBXRDW,Red cell distribution width,%,FALSE
+LBXPLTSI,Platelet count,1000 cells/uL,FALSE
+LBXMPSI,Mean platelet volume,fL,FALSE
+LBXCRP,CRP,log(mg/dL),TRUE
+LBXGH,Glycohemoglobin,%,FALSE
+SSBNP,NT-proBNP (surplus),log(pg/ml),TRUE
+LBDSALSI,Albumin,g/L,FALSE
+LBXSATSI,Alanine Aminotransferase (ALT),log(U/L),TRUE
+LBXSASSI,Aspartate Aminotransferase (AST),log(U/L),TRUE
+LBXSAPSI,Alkaline Phosphatase (ALP),log(U/L),TRUE
+LBDSBUSI,Blood Urea Nitrogen,mmol/L,FALSE
+LBDSCASI,Calcium total,mmol/L,FALSE
+LBXSC3SI,Bicarbonate,mmol/L,FALSE
+LBDSGLSI,Glucose,mmol/L,FALSE
+LBXSLDSI,Lactate Dehydrogenase (LDH),log(U/L),TRUE
+LBDSPHSI,Phosphorus,mmol/L,FALSE
+LBDSTBSI,Bilirubin total,umol/L,FALSE
+LBDSTPSI,Protein total,g/L,FALSE
+LBDSUASI,Uric acid,umol/L,FALSE
+LBDSCRSI,Creatinine,log(umol/L),TRUE
+LBXSNASI,Sodium,mmol/L,FALSE
+LBXSKSI,Potassium,mmol/L,FALSE
+LBXSCLSI,Chloride,mmol/L,FALSE
+LBDSGBSI,Globulin,g/L,FALSE
+LDLV,Low-Density Lipoprotein,mmol/L,FALSE
+crAlbRat,Log Urine Albumin-to-Creatinine Ratio,log(mg/g),TRUE
+fs1Score,Co-morbidity index.,Score,FALSE
